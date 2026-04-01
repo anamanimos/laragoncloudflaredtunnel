@@ -1,0 +1,13 @@
+{
+    "settings": {
+        "tunnel_name": "PC-laragon-tunnel",
+        "cloudflared_path": "D:\\laragon\\bin\\cloudflared"
+    },
+    "mappings": {
+        "cloudflare.test": "cloudflare.anam.ch",
+        "crm.test": "crm.anam.ch"
+    },
+    "active_tunnels": [
+        "cloudflare.test"
+    ]
+}
